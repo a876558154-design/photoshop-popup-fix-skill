@@ -1,0 +1,10 @@
+# Local runtime data; never publish program files, backups or diagnostic records.
+*.exe
+*.dll
+*.bak
+*.popup-fix-backup
+*.popup-fix.json
+*.log
+.env
+.env.*
+test-results/
